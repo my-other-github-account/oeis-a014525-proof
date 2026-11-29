@@ -1,0 +1,33 @@
+{
+  "accepted": true,
+  "verdict": {
+    "file": "proofs/oeis-a014525.lean",
+    "type": "proof",
+    "problem": "oeis-a014525",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAStatements.S_oeis_a014525",
+    "errors": [],
+    "target": "type_of% @OMA.S_oeis_a014525.main",
+    "decl": "OMA.S_oeis_a014525.main",
+    "prerequisite": "statements/oeis-a014525.lean",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "OMASubmission_8.lean:275:36: warning: Variable name `hn` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hn\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nOMASubmission_8.lean:363:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_8.lean:515:2: warning: Try this: \n  haveI\u0335\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_8.lean:701:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_8.lean:853:4: warning: Try this: \n  haveI\u0335\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_8.lean:964:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_8.lean:1060:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_8.lean:1199:31: warning: Variable name `hk` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hk\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nOMASubmission_8.lean:1424:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_8.lean:1738:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_8.lean:1831:29: warning: This simp argument is unused:\n  Pi.mulSingle_eq_of_ne h\n\nHint: Omit it from the simp argument list.\n  [apply] simp [localPerm, spin, Pi.mulSingle_eq_of_ne h', h, h', add_assoc]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_8.lean:1831:53: warning: This simp argument is unused:\n  Pi.mulSingle_eq_of_ne h'\n\nHint: Omit it from the simp argument list.\n  [apply] simp [localPerm, spin, Pi.mulSingle_eq_of_ne h, h, h', add_assoc]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_8.lean:1841:28: warning: This simp argument is unused:\n  Pi.mulSingle_eq_of_ne h\n\nHint: Omit it from the simp argument list.\n  [apply] simp [localPerm, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "proof_sha256": "dee1a0c586dab80911e42bbac01bc816d9724a1e19ee9730d125d5f02ae5032d",
+  "fc_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "checker_sha256": "62219ed98f0e0247641baf88bf21b746557592efcfc0602091be46540d04511d",
+  "memory_limit_bytes": 6442450944,
+  "swap_enabled": false,
+  "cpus": "14,15",
+  "peak_cgroup_bytes": 1573863424,
+  "container_image": "sha256:5a88bb2fe327cb4c2944d1b9c644aec4d32954ad08f49c24f3d17e8cd3145667",
+  "container_exit": 0,
+  "oom_killed": false,
+  "started_at": "2026-11-29T09:34:09.302942062Z",
+  "finished_at": "2026-11-29T09:34:46.636739416Z"
+}
